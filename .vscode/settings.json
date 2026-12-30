@@ -2,6 +2,11 @@
     "files.autoSave": "afterDelay",
     "files.autoSaveDelay": 700,
     "editor.minimap.enabled": false,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "editor.inlineSuggest.enabled": false,
     "workbench.editorAssociations": {   
         "*.md": "vscode.markdown.preview.editor"
     }
