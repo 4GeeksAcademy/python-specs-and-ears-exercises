@@ -1,0 +1,36 @@
+{
+  "language": "python3",
+  "slug": "python-specs-and-ears-exercises",
+  "title": {
+    "us": "Specs and EARS",
+    "es": "Specs y EARS"
+  },
+  "description": {
+    "us": "8 auto-graded exercises to write requirements that can be checked: EARS patterns, scope, specs, plans and tasks, and how to change a spec before the code.",
+    "es": "8 ejercicios autocorregidos para escribir requisitos comprobables: patrones EARS, alcance, specs, planes y tareas, y cómo cambiar una spec antes que el código."
+  },
+  "repository": "https://github.com/4GeeksAcademy/python-specs-and-ears-exercises",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/python-specs-and-ears-exercises/main/preview.png",
+  "difficulty": "INTERMEDIATE",
+  "duration": 3,
+  "projectType": "exercise",
+  "grading": "isolated",
+  "localhostOnly": false,
+  "gitpod": true,
+  "technologies": [
+    "python",
+    "ai-agents"
+  ],
+  "bugsLink": "https://github.com/4GeeksAcademy/python-specs-and-ears-exercises/issues/new",
+  "delivery": {
+    "instructions": "",
+    "formats": [
+      "url"
+    ],
+    "regex": ""
+  },
+  "editor": {
+    "agent": "vscode",
+    "version": "5.0"
+  }
+}
